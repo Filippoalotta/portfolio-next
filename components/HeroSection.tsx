@@ -29,8 +29,7 @@ export default function HeroSection() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-base text-slate-600 leading-relaxed sm:text-lg">
-            Ciao, sono{' '}
-            <strong className="text-slate-900">Filippo Alotta</strong>, sviluppo{" "}
+             Realizzazione{" "}
             <strong className="text-slate-900">siti web veloci, e-commerce e software</strong> su misura a
             Palermo. Aiuto aziende e professionisti a farsi trovare su Google e
             ad acquisire nuovi clienti, con tecnologie moderne, zero template
@@ -70,7 +69,7 @@ export default function HeroSection() {
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-slate-900/10 shadow-xl">
               <Image
                 src={SITE_CONFIG.profileImage}
-                alt="Filippo Alotta - Sviluppatore Web, E-Commerce e Software Freelance a Palermo"
+                alt="Filippo Alotta - Realizzazione Siti Web, E-Commerce e Software a Palermo"
                 fill
                 priority
                 sizes="(max-width: 1024px) 360px, 380px"
