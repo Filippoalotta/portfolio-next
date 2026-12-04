@@ -17,7 +17,7 @@ Target geografico principale: **Palermo e Sicilia** (presenza locale + incontri 
 
 ### Elementi chiave di conversione integrati
 1. **Barra di navigazione fissa (`components/Navbar.tsx`)**:
-   - Navigazione immediata tra le sezioni (`Servizi`, `Progetti`, `Metodo`, `Percorso`, `FAQ`) su desktop e mobile, con pulsante CTA sempre accessibile (`Richiedi Preventivo`).
+   - Navigazione immediata tra le sezioni (`Servizi`, `Progetti`, `Metodo`, `FAQ`) su desktop e mobile, con pulsante CTA sempre accessibile (`Richiedi Preventivo`).
 2. **Hero pulita & Foto profilo (`components/HeroSection.tsx`)**:
    - Badge di disponibilità attiva (`Disponibile per nuovi progetti freelance`).
    - Titolo orientato ai benefici per il cliente, CTA primaria (`Richiedi un preventivo gratuito`), link rapidi e foto profilo (`public/images/filippo-alotta.jpg`) ottimizzata con `next/image` e `priority`.

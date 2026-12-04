@@ -9,7 +9,6 @@ const NAV_ITEMS = [
   { href: '/#servizi', label: 'Servizi' },
   { href: '/#progetti', label: 'Progetti' },
   { href: '/#metodo', label: 'Metodo' },
-  { href: '/#esperienze', label: 'Percorso' },
   { href: '/#faq', label: 'FAQ' },
 ];
 
